@@ -1,0 +1,30 @@
+{
+  "name": "smart-business-content-management-platform",
+  "version": "1.0.0",
+  "description": "Smart Business & Content Management Platform - Complete MERN Stack Application",
+  "scripts": {
+    "server": "npm --prefix server run dev",
+    "server:start": "npm --prefix server start",
+    "client": "npm --prefix client run dev",
+    "client:build": "npm --prefix client run build",
+    "seed": "npm --prefix server run seed",
+    "install:all": "npm --prefix server install && npm --prefix client install && npm install",
+    "test:server": "npm --prefix server run test:coverage",
+    "test:client": "npm --prefix client run test:coverage",
+    "test:e2e": "playwright test",
+    "test:all": "npm run test:server && npm run test:client && npm run test:e2e"
+  },
+  "keywords": [
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "business-management",
+    "content-management"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1"
+  }
+}

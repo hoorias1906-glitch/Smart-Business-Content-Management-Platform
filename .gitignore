@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+# Build & coverage outputs
+dist/
+dist-ssr/
+coverage/
+test-results/
+testing/playwright-report/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Postman local workspace metadata (keep testing/postman/ tracked)
+.postman/
+/postman/
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,12 @@
+{
+  "id": "sbcmp-local-env",
+  "name": "SBCMP Local Environment",
+  "values": [
+    { "key": "baseUrl", "value": "http://localhost:5001", "enabled": true },
+    { "key": "token", "value": "", "enabled": true },
+    { "key": "businessId", "value": "", "enabled": true },
+    { "key": "contentId", "value": "", "enabled": true },
+    { "key": "customerId", "value": "", "enabled": true }
+  ],
+  "_postman_variable_scope": "environment"
+}
